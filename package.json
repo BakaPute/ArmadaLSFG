@@ -1,6 +1,10 @@
 {
   "name": "armada-lsfg",
   "version": "0.1.5",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BakaPute/ArmadaLSFG.git"
+  },
   "description": "Decky plugin for managing LSFG-VK profiles on ArmadaOS.",
   "type": "module",
   "scripts": {
